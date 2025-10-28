@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Physiomobile RM90 Off Year-End Deal</title>
+  <meta name="description" content="Physiomobile RM90 Off Year-End Deal for physiotherapy sessions. Book now to enjoy assessment, treatment, exercise therapy, consultation and home programme.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // countdown to 31 Dec 2025
+    function updateCountdown() {
+      var endDate = new Date('2025-12-31T23:59:59');
+      var now = new Date();
+      var diff = endDate - now;
+      if (diff < 0) {
+        document.getElementById('countdown').innerHTML = 'Deal ended';
+        return;
+      }
+      var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      var hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      var minutes = Math.floor((diff / (1000 * 60)) % 60);
+      var seconds = Math.floor((diff / 1000) % 60);
+      document.getElementById('countdown').innerHTML = days + 'd ' + hours + 'h ' + minutes + 'm ' + seconds + 's ';
+    }
+    setInterval(updateCountdown, 1000);
+    // contact functions
+    function bookViaWhatsApp() {
+      var message = "Hello, I'm interested in the RM90 Off Year-End Deal. I'd like to book a physiotherapy session.";
+      window.location.href = 'https://wa.me/60189889642?text=' + encodeURIComponent(message);
+    }
+    function callNow() {
+      window.location.href = 'tel:0378000642';
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="bg-white shadow">
+    <div class="max-w-4xl mx-auto px-4 py-6 text-center">
+      <h1 class="text-3xl font-bold text-red-600">RM90 Off Year-End Deal</h1>
+      <p class="mt-2 text-lg">Book your physiotherapy session today!</p>
+      <div id="countdown" class="mt-2 text-sm font-medium text-gray-600"></div>
+    </div>
+  </header>
+  <main class="max-w-4xl mx-auto px-4 py-8 space-y-8">
+    <section class="bg-white p-6 rounded-lg shadow">
+      <h2 class="text-xl font-semibold text-gray-800 mb-2">Deal Details</h2>
+      <p class="mb-2"><span class="line-through text-gray-500">RM250</span> <span class="text-2xl font-bold text-red-600">RM160</span> per session (1 hour)</p>
+      <ul class="list-disc list-inside space-y-1">
+        <li>Assessment</li>
+        <li>Treatment</li>
+        <li>Exercise Therapy</li>
+        <li>Home Exercise Program</li>
+        <li>Consultation</li>
+      </ul>
+      <p class="mt-3 text-sm text-gray-600">Valid for cash or self-pay only. Housecall charge RM2 per km.</p>
+    </section>
+    <section class="bg-white p-6 rounded-lg shadow">
+      <h2 class="text-xl font-semibold text-gray-800 mb-4">Book Your Session</h2>
+      <p class="mb-4">Ready to start your journey to better health? Contact us via WhatsApp or call directly.</p>
+      <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+        <button onclick="bookViaWhatsApp()" class="flex-1 bg-green-500 hover:bg-green-600 text-white py-3 px-4 rounded">WhatsApp Us (018-988 9642)</button>
+        <button onclick="callNow()" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-3 px-4 rounded">Call Now (03-7800 0642)</button>
+      </div>
+    </section>
+    <section class="bg-white p-6 rounded-lg shadow">
+      <h2 class="text-xl font-semibold text-gray-800 mb-4">Our Centres</h2>
+      <div class="space-y-4">
+        <div>
+          <h3 class="font-medium">Shah Alam</h3>
+          <p>NO 27 G, Indah Alam Condominium, 4, Jalan Jubli Perak 22/1, Seksyen 22, 40300 Shah Alam, Selangor</p>
+          <p class="text-sm text-gray-600">Landmark: Section 22 - CSR Factory</p>
+        </div>
+        <div>
+          <h3 class="font-medium">Bangi</h3>
+          <p><a href="https://maps.app.goo.gl/Z8rKwLK5xuZ6AYVo8?g_st=ipc" class="text-blue-600 underline">View on Google Maps</a></p>
+          <p class="text-sm text-gray-600">Landmark: SRI Ayesha School (Section 9)</p>
+        </div>
+        <div>
+          <h3 class="font-medium">Wangsa Melawati</h3>
+          <p><a href="https://maps.app.goo.gl/awh1Jn6cMTcZ3SW98?g_st=ipc" class="text-blue-600 underline">View on Google Maps</a></p>
+          <p class="text-sm text-gray-600">Landmark: Back of RHB Bank (Dataran Wangsa)</p>
+        </div>
+        <div>
+          <h3 class="font-medium">Adda Heights</h3>
+          <p><a href="https://maps.app.goo.gl/NHdpPSxdsGRQg6Cs8?g_st=ipc" class="text-blue-600 underline">View on Google Maps</a></p>
+          <p class="text-sm text-gray-600">Landmark: Klinik Gigi Adda (Jalan Adda)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-gray-800 text-gray-200 py-4">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <p>Physiomobile © 2025. All rights reserved.</p>
+    </div>
+  </footer>
+  <div class="fixed bottom-0 left-0 right-0 bg-white shadow-md py-3 px-4 flex justify-between sm:justify-center space-x-2 sm:space-x-4">
+    <button onclick="bookViaWhatsApp()" class="flex-1 sm:flex-none sm:w-auto bg-green-500 hover:bg-green-600 text-white py-2 px-4 rounded">WhatsApp</button>
+    <button onclick="callNow()" class="flex-1 sm:flex-none sm:w-auto bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded">Call Now</button>
+  </div>
+</body>
+</html>
